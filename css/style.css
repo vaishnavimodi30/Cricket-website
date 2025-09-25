@@ -1,0 +1,204 @@
+ *{
+	 margin: 0px;
+	 padding: 0px;;
+ }
+#navbar.blac
+{
+	background:rgba(0,0,0,.8)!important;
+}
+.bgimg{
+	height:80vh;
+	background-image:url("../img/icc.jpg");
+	background-position:0% 9%;
+	background-size:cover;
+	background-repeat:no-repeat;
+	background-attachment:fixed;
+	margin:0;
+	padding:0;
+	}
+	
+.bgimg2{
+	background-image:url("../img/icc2.jpg");
+	background-position:0% 9%;
+	background-size:cover;
+	background-repeat:no-repeat;
+	background-attachment:fixed;
+	margin:0;
+	padding:0;
+}.navbar{
+	text-transform:uppercase;
+	font-weight:700;
+	font-size:.9rem;
+	letter-spacing:.1rem;
+	background:rgba(0,0,0,.1)!important;
+	width:100%
+	
+}
+.navbar-brand
+{
+	height:3rem;	
+}
+.navbar-nav li{
+	padding:.7rem ;
+	
+	
+}
+.navbar-dark .navbar-nav .nav-link{
+	color:#fff;
+	padding-top:.8rem;
+	
+}
+
+.navbar-dark .navbar-nav .nav-link:hover{
+	color:#18d26e;
+}
+.navbar-dark .navbar-nav .nav-link.active{
+	color:#18d26e;
+}
+	
+.brow{
+	margin-top:30px;
+}
+
+.abouttext{
+	background-color:rgba(00, 00, 00, 0.5);
+	width:700px;
+	margin-top:180px;
+}
+
+.footer{
+	  padding:20px;
+	  color:#fff;
+	  height:160px;
+	  background:#35424a;
+	  margin-bottom:5px;
+	  text-align:center;
+
+	 
+ }
+ 
+  
+  .dark{
+	  padding:15px;
+	  background:#35424a;
+	  color:#ffff;
+	  margin-top:10px;
+	  margin-bottom:10px;
+
+  }
+  
+table, td, th {  
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+table {
+  border-collapse: collapse;
+  width:400px;
+}
+
+th, td {
+  padding: 15px;
+}
+.table-head{
+	background-color:#F6F7F3;
+}
+.table-link{
+	color:#070D3E;
+	font-weight: bold;
+}
+.img{
+	width:30px;
+	height:20px;
+}
+.table{
+	background-color:rgba(00, 00, 00, 0.5);
+}
+.area {
+  margin-top:20px;
+  color:#000;
+  font-family: 'Dosis', sans-serif;
+}
+ 
+ /* Media Queries */
+
+  @media(max-width:1920px){
+    
+  }
+@media(min-width:375px){
+	container,
+	card group,
+	card-body,
+	card-title,
+	card-text{
+		text-align:center;
+		width:100%;
+		float:none;
+	}
+
+}
+@media screen and (max-width: 360px)
+{
+	.bgimg
+	{
+		background-position:50% 50%;
+	}
+	.bgimg1
+	{
+		background-position:50% 50%;
+	}
+		.table
+	{
+		width:300px;
+		padding-left:0px;
+	}
+ 
+	.abouttext
+	{
+		width:50px;
+		margin-top:40px;
+		padding:5px;
+	}
+}
+@media screen and (max-width: 600px)
+{
+	.bgimg
+	{
+		background-position:50% 50%;
+	}
+.bgimg1
+	{
+		background-position:50% 50%;
+	}
+	.table
+	{
+		width:300px;
+		padding-left:0px;
+	}
+ 
+	.abouttext
+	{
+		width:50px;
+		margin-top:40px;
+		padding:5px;
+		margin-top:50px;
+	}
+}
+@media screen and (max-width: 992px)
+{
+	.table
+	{
+		width:350px;
+		padding-left:0px;
+	}
+ 
+	.abouttext
+	{
+		width:300px;
+		margin-top:200px;
+		margin-bottom:50px;
+	}
+}
+ 
+ 
+ 
